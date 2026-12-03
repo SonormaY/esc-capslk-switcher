@@ -12,7 +12,7 @@
 		"sources": "https://github.com/PsychedelicPalimpsest/esc-capslk-switcher",
 		"issues": "https://github.com/PsychedelicPalimpsest/esc-capslk-switcher/issues"
 	},
-	"license": "AGPL-V3 only",
+	"license": "GPL-3.0-or-later",
 	"icon": "assets/capslock-fix/icon.png",
 	"environment": "client",
 	"mixins": [
