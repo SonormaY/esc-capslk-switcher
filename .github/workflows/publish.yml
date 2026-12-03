@@ -31,7 +31,7 @@ jobs:
         uses: Kir-Antipov/mc-publish@v3
         with:
           modrinth-token: ${{ secrets.MODRINTH_TOKEN }}
-          modrinth-id: esc-capslock-reborn
+          modrinth-id: CCXojSQ1
           files: build/libs/!(*-@(dev|sources|javadoc)).jar
           loaders: fabric
           game-versions: 26.3
