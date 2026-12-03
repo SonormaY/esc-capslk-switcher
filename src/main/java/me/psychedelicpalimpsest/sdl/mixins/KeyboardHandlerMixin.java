@@ -15,11 +15,11 @@
  * along with this program.  If not, see <https://www.gnu.org/licenses/>.
  */
 
-package me.psychedelicpalimpsest.newest.mixins;
+package me.psychedelicpalimpsest.sdl.mixins;
 
 import net.minecraft.client.KeyboardHandler;
 import net.minecraft.client.input.KeyEvent;
-import org.lwjgl.glfw.GLFW;
+import org.lwjgl.sdl.SDLScancode;
 import org.spongepowered.asm.mixin.Mixin;
 
 import org.spongepowered.asm.mixin.injection.At;
@@ -32,13 +32,13 @@ public class KeyboardHandlerMixin {
             method = "keyPress",
             at = @At("HEAD"),          // Must be HEAD for arguments
             argsOnly = true,           // Only target method parameters, not local vars
-            index = 4                  // Parameter index (0 = 'this', 1 = first param)
+            index = 4                  // Parameter index (0 = 'this', 1-2 = window long, 3 = action)
     )
     public KeyEvent onKeyInput(KeyEvent value) {
         if (value.isEscape()) {
-            value = new KeyEvent(GLFW.GLFW_KEY_CAPS_LOCK, value.scancode(), value.modifiers());
-        } else if (value.input() == GLFW.GLFW_KEY_CAPS_LOCK) {
-            value = new KeyEvent(GLFW.GLFW_KEY_ESCAPE, value.scancode(), value.modifiers());
+            value = new KeyEvent(SDLScancode.SDL_SCANCODE_CAPSLOCK, value.keycode(), value.modifiers());
+        } else if (value.input() == SDLScancode.SDL_SCANCODE_CAPSLOCK) {
+            value = new KeyEvent(SDLScancode.SDL_SCANCODE_ESCAPE, value.keycode(), value.modifiers());
         }
 
         return value;
