@@ -2,15 +2,15 @@
 	"schemaVersion": 1,
 	"id": "capslock-fix",
 	"version": "${version}",
-	"name": "Capslock fix",
-	"description": "Make vim linux users happy",
+	"name": "Escape Caps Lock Reborn",
+	"description": "Swaps the Escape and Caps Lock keys in Minecraft.",
 	"authors": [
-		"psychedelicpalimpsest"
+		"SonormaY"
 	],
 	"contact": {
-		"homepage": "https://legacy.curseforge.com/minecraft/mc-mods/escape-caps-lock-swapper",
-		"sources": "https://github.com/PsychedelicPalimpsest/esc-capslk-switcher",
-		"issues": "https://github.com/PsychedelicPalimpsest/esc-capslk-switcher/issues"
+		"homepage": "https://modrinth.com/mod/esc-capslock-reborn",
+		"sources": "https://github.com/SonormaY/esc-capslk-switcher",
+		"issues": "https://github.com/SonormaY/esc-capslk-switcher/issues"
 	},
 	"license": "GPL-3.0-or-later",
 	"icon": "assets/capslock-fix/icon.png",
