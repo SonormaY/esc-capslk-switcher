@@ -1,6 +1,6 @@
 {
 	"required": true,
-	"package": "me.psychedelicpalimpsest.${mixins}.mixins",
+	"package": "me.sonorma.${mixins}.mixins",
 	"compatibilityLevel": "JAVA_21",
 	"mixins": [
 	],

@@ -1,5 +1,5 @@
 /**
- * Copyright (C) 2025 - PsychedelicPalimpsest
+ * Copyright (C) 2026 - SonormaY
  *
  * This program is free software: you can redistribute it and/or modify
  * it under the terms of the GNU General Public License as published by
@@ -15,7 +15,7 @@
  * along with this program.  If not, see <https://www.gnu.org/licenses/>.
  */
 
-package me.psychedelicpalimpsest.sdl.mixins;
+package me.sonorma.sdl.mixins;
 
 import net.minecraft.client.KeyboardHandler;
 import net.minecraft.client.input.KeyEvent;
